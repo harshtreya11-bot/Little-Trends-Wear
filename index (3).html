@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baby Shoes -Shoes Collection</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+    }
+
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 32px;
+    }
+
+    nav {
+      background-color: #0056b3;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+   av a:hover {
+      text-decoration: underline; n
+    }
+
+    .hero {
+      background-image: url('https://thumbs.dreamstime.com/b/many-children-s-shoes-neutral-background-42741884.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+
+    .product p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .product button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .product button:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>Baby Shoes -Shoes Collection</header>
+
+  
+  <section class="hero">
+    <h1>Baby Boys  Shoes -Shoes Collection</h1>
+    <p>Explore Trendy shoes for  Babies Boys </p>
+  </section>
+
+  <section class="products" id="shirts">
+    <div class="product">
+      <img src="https://www.pinkblueindia.com/blog/wp-content/uploads/2016/10/sneakers-children.jpg" alt="Black Cloth Shoes">
+      <h3>Black Cloth Shoes</h3>
+      <p>₹499</p>
+      <button onclick="addToCart('Black Cloth Shoes')">Add to Cart</button>
+      <button onclick="Buy('Black Cloth Shoes')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdCgPK8ss1ryI2cNeXJXbcWra4DHsSFwG6OtPlMbiRx0AbNovzQRuiW-D-lweNR4b9BKo&usqp=CAU" alt="Brown Leather shoes">
+      <h3>Brown Leather Shoes</h3>
+      <p>₹699</p>
+      <button onclick="addToCart('Brown Leather Shoes')">Add to Cart</button>
+      <button onclick="Buy('Brown Leather Shoes')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCpUieKFYPtfMZXVAvPmP_QM4sXULWh0d8oyHrBQINivHl71RaCxK6W-fRfclYGtigUMY&usqp=CAU" alt="White sketcher">
+      <h3>Black White Sketcher</h3>
+      <p>₹699</p>
+     <button onclick="Add to Cart('Black White Sketcher')">Add to Cart</button>
+     <button onclick="Buy('Black White Sketcher')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://down-my.img.susercontent.com/file/vn-11134208-7r98o-ln083w0s2b77ba" alt="Brown Colour Shoes">
+      <h3>Brown Colour Shoes</h3>
+      <p>₹849</p>
+      <button onclick="addToCart('Brown Colour Shoes')">Add to Cart</button>
+      <button onclick="Buy('Brown Colour Shoes')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://img.freepik.com/free-photo/baby-shoes_1203-6983.jpg?semt=ais_hybrid&w=740&q=80" alt="denim shoes ">
+      <h3>denim shoes</h3>
+      <p>₹449</p>
+      <button onclick="Add to caart('denim shoes')">Add to Cart</button>
+      <button onclick="Buy('denim shoes')">Buy</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Stylish shoes  for kids 
+  </footer>
+
+  <script>
+    function addToCart(productName) {
+      alert(productName + ' has been added to your cart!');
+    }
+  </script>
+</body>
+
+</html>

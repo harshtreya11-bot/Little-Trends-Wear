@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baby Shoes -Shoes Collection</title>
+  <link rel="stylesheet" href="/Users/tusharsundesha/Desktop/Programe/Project/styles (8).css">
+  <link rel="stylesheet" href="/Users/tusharsundesha/Desktop/Programe/Project/script (8).js">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+    }
+
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 32px;
+    }
+
+    nav {
+      background-color: #0056b3;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+   av a:hover {
+      text-decoration: underline; n
+    }
+
+    .hero {
+      background-image: url('https://saramondo.com/cdn/shop/files/Elegantne_cipelice_za_bebe_s_cvjetnim_detaljem_overview.jpg?v=1738762248');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+
+    .product p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .product button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .product button:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>Baby Girl Shoes -Shoes Collection</header>
+
+  
+  <section class="hero">
+    <h1>Baby Girls Shoes -Shoes Collection</h1>
+    <p>Explore Trendy shoes for  Baby Girls </p>
+  </section>
+
+  <section class="products" id="shirts">
+    <div class="product">
+      <img src="https://i.etsystatic.com/16741619/r/il/fd4bfe/5192845858/il_570xN.5192845858_agpb.jpg" alt="Crochet pattern Girls Sandels">
+      <h3>Crochet pattern Girls Sandels</h3>
+      <p>₹599</p>
+      <button onclick="addToCart('Crochet pattern Girls Sandels')">Add to Cart</button>
+      <button onclick="Buy('Crochet pattern Girls Sandels')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://i5.walmartimages.com/seo/Relanfenk-Baby-Shoes-Kids-Girls-Bowknot-LED-Luminous-Boots-Sport-Sneakers-Shoes_cceb4145-9a72-4743-9981-6d6b0963c25b.1d095036e538ccf52dfc52ee41506241.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF" alt="Pink Baby eye design shoes">
+      <h3>Pink Baby eye design shoes</h3>
+      <p>₹499</p>
+      <button onclick="addToCart('Pink Baby eye design shoes')">Add to Cart</button>
+      <button onclick="Buy('Pink Baby eye design shoes')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://tiimg.tistatic.com/fp/1/008/588/washable-lightweight-comfortable-baby-girls-sandals-848.jpg" alt="Washable Lightweight Comfortable Baby Girls Sandals">
+      <h3>Washable Lightweight Comfortable Baby Girls Sandals</h3>
+      <p>₹499</p>
+     <button onclick="Add to Cart('Washable Lightweight Comfortable Baby Girls Sandals')">Add to Cart</button>
+     <button onclick="Buy('Washable Lightweight Comfortable Baby Girls Sandals')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://cc-west-usa.oss-accelerate.aliyuncs.com/9cca9ab2-6a6e-499e-bc24-4988cf992aca.jpg" alt="Baby Sandal Baby Sandal Summer Girls Shoes Baotou Baby Sandals Baby Shoes Soft Bottom Non">
+      <h3>Baby Sandal Baby Sandal Summer Girls Shoes Baotou Baby Sandals Baby Shoes Soft Bottom Non</h3>
+      <p>₹849</p>
+      <button onclick="addToCart('Baby Sandal Baby Sandal Summer Girls Shoes Baotou Baby Sandals Baby Shoes Soft Bottom Non')">Add to Cart</button>
+      <button onclick="Buy('Baby Sandal Baby Sandal Summer Girls Shoes Baotou Baby Sandals Baby Shoes Soft Bottom Non')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://saramondo.com/cdn/shop/files/Elegantne_cipelice_za_bebe_s_cvjetnim_detaljem_blue.jpg?v=1738762248" alt="Elegant baby shoes with floral details ">
+      <h3>Elegant baby shoes with floral details </h3>
+      <p>₹449</p>
+      <button onclick="Add to caart('Elegant baby shoes with floral details')">Add to Cart</button>
+      <button onclick="Buy('Elegant baby shoes with floral details ')">Buy</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Stylish shoes  for kids 
+  </footer>
+
+  <script>
+    function addToCart(productName) {
+      alert(productName + ' has been added to your cart!');
+    }
+  </script>
+</body>
+
+</html>

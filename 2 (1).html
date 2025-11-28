@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baby Romper - Romper Collection</title>
+ <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+    }
+
+    header {
+      background-color: #007bff;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 32px;
+    }
+
+    nav {
+      background-color: #0056b3;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+   av a:hover {
+      text-decoration: underline; n
+    }
+
+    .hero {
+      background-image: url('https://poshpeanut.com/cdn/shop/articles/main__poshpeanut2024-lifestyle-1.jpg?v=1726607625&width=500');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      padding: 15px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+
+    .product p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .product button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .product button:hover {
+      background-color: #0056b3;
+    }
+
+    footer {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>Baby Romper - Romper Collection</header>
+
+  
+  <section class="hero">
+    <h1>Baby Romper - Romper Collection</h1>
+    <p>Explore Comfortable Romper for Babies </p>
+  </section>
+
+  <section class="products" id="shirts">
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuV0PuSNp2P5eTRG1jl6kRUWT1p8oFzn9raLnpZ9WbjTxpKWVQ-DfJW-tZJ3Z7azWNUMg&usqp=CAU" alt="Pink Colour Frok">
+      <h3>Cream Colour Beautifuul Romper</h3>
+      <p>₹399</p>
+      <button onclick="addToCart('Cream Colour Beautifuul Romper')">Add to Cart</button>
+      <button onclick="Buy('Cream Colour Beautifuul Romper')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWEmRVJ4-MBuDf0QYD5ogpe0r7-wEDDC3R6yknN4y50il0EqLSph0Af8kwYXjZ2LM3qBo&usqp=CAU" alt="Crochet baby outfit">
+      <h3>Crochet baby outfit</h3>
+      <p>₹799</p>
+      <button onclick="addToCart('Crochet baby outfit')">Add to Cart</button>
+      <button onclick="Buy('Crochet baby outfit')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVQP4IpimHhejqADf11t5FLyywjAQzmO2jmFg08xHnqHEEVpDcJT8-wtj5NFvEqo6Rycg&usqp=CAU" alt="Panda Outfit for baby">
+      <h3>Panda Outfit for baby</h3>
+      <p>₹599</p>
+     <button onclick="Add to Cart('Panda Outfit for baby')">Add to Cart</button>
+     <button onclick="Buy('Panda Outfit for baby')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://knitroot.com/wp-content/uploads/2025/01/4-2-450x450.webp" alt="Holi theme Romper">
+      <h3>Holi theme Romper</h3>
+      <p>₹349</p>
+      <button onclick="addToCart('Holi theme Romper')">Add to Cart</button>
+      <button onclick="Buy('Holi theme Romper')">Buy</button>
+    </div>
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQICTWCA8Szu9k2QYQdEUo9zPaUn-RWUNYJ1k6g0cGyj3yerIkYj2QmhMQJxH1insgN-qM&usqp=CAU"alt="Blue Colour Outfit">
+      <h3>Crochet blur colour romper</h3>
+      <p>₹999</p>
+      <button onclick="Add to caart('Crochet blur colour romper')">Add to Cart</button>
+      <button onclick="Buy('Crochet blur colour romper')">Buy</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Stylish Romper for kids 
+  </footer>
+
+  <script>
+    function addToCart(productName) {
+      alert(productName + ' has been added to your cart!');
+    }
+  </script>
+</body>
+
+</html>
