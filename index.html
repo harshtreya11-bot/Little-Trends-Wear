@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Trends - Kidswear</title>
+   <link rel="stylesheet" href="/Users/tusharsundesha/Desktop/Programe/Project/Girls wear dresses.html">
+  <link rel="stylesheet" href="/Users/tusharsundesha/Desktop/Programe/Project/Kidswear_dresses_updated.html">
+  <link rel="stylesheet" href="/Users/tusharsundesha/Desktop/Programe/Project/babyshoes.html">
+<link rel="stylesheet" href="index (5).html.html">
+<link rel="stylesheet" href="/Users/tusharsundesha/Desktop/Programe/Project/script (7).js">
+<link rel="stylesheet" href="index (6) (1).html">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff6f61;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #ffcccb;
+      padding: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #ff6f61;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 30px 10px;
+      background-image: url('https://www.shutterstock.com/image-photo/happiness-childhood-people-concept-magazine-260nw-2149452937.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .product h3 {
+      margin: 10px 0 5px;
+    }
+
+    .product button {
+      padding: 8px 16px;
+      background-color: #ff6f61;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .product button:hover {
+      background-color: #e65b50;
+    }
+
+    footer {
+      background-color: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    Little Trends - Kidswear
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Trendy Outfits for Kids</h1>
+    <p>Fashionable & Comfortable Clothes for All Ages</p>
+  </section>
+  <section class="products" id="products">
+    <div class="product">
+      <img src="https://printmytops.co.uk/cdn/shop/products/someones-feral-child-t-shirt-sweatshirt-print-my-tops-1-2-years-black-713685.jpg?v=1698131571" alt="Boy's T-shirt">
+      <h3>Boy's T-shirt</h3>
+      <p>₹499</p>
+      <button onclick="addToCart('Boy\'s T-shirt')">Add to Cart</button>
+      <button onclick="location.href='Boys wear Shirts.html'">Know More</button>
+    </div>
+    <div class="product">
+      <img src="https://www.mydesignation.com/cdn/shop/files/onam-kids-tshirt-kids-printed-t-shirt-mydesignation-1578409.jpg?v=1752056488&width=1500" alt="Girl's Dress">
+      <h3>Girl's Dress</h3>
+      <p>₹699</p>
+      <button onclick="addToCart('Girl\'s Dress')">Add to Cart</button>
+      <button onclick="location.href='Girls wear dresses.html'">Know More</button>
+    </div>
+    <div class="product">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtLFcKzzg2zs_-rcVDgfjsWWpCuY77EiprAw&s" alt="Baby Romper">
+      <h3>Baby Romper</h3>
+      <p>₹399</p>
+      <button onclick="addToCart('Baby Romper')">Add to Cart</button>
+      <button onclick="location.href='baby Romper.Html.html'">Know More</button>
+    </div>
+    <div class="product">
+      <img src="https://www.jiomart.com/images/product/original/rvkx2gdbbl/kats-kids-chu-chu-sound-musical-first-walking-shoes-for-baby-boys-and-baby-girls-9-months-to-24-months-product-images-rvkx2gdbbl-0-202309211937.jpg?im=Resize=(500,630)" alt="Baby Shoes">
+      <h3>Baby Boys Shoes</h3>
+      <p>₹300</p>
+      <div>
+      <button onclick="addToCart('Baby Boys  Shoes')">Add to Cart</button>
+      <button onclick="location.href='index (5).html'"> Know More </button>
+    </div>
+    <style>.products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product {
+      background-color: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+</style>
+      <div class="product"><style></style>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAKgvW8aPbjz82jjtxtN-1QI7Xp67qJIz4iUwvSTnUFwml51ChXNRURU5AQHVQ58pJyH0&usqp=CAU" alt="Baby Romper">
+      <h3>Baby Girls Shoes</h3>
+      <p>₹300</p>
+      <button onclick="addToCart('Baby Girls Shoes')">Add to Cart</button>
+      <button onclick="location.href='index (6) (1).html'">Know More</button>
+      
+   </div>
+   </section>
+</head>
+
+  <footer>
+    &copy; 2025 Little Trends | All Rights Reserved
+  </footer>
+
+  <script>
+    function addToCart(productName) {
+      alert(productName + ' has been added to your cart!');
+    }
+  </script>
+</body>
+
+</html>
